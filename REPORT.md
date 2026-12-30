@@ -7,7 +7,7 @@
 
 **Problem.** Freelancers and small teams get project requests by chat or email that leave out pages, features, content, deadline or the definition of done. If the builder guesses, the client may expect something different.
 
-**Evidence.** The organiser's example, "Build a modern website quickly", shows the gap. BriefReady finds one confirmed point in it (a website), two unclear words, and no pages, features, content owner, budget, audience or definition of done. We have not included interviews or surveys. `[TEAM: add real evidence here if you have any, or delete this line]`
+**Evidence.** The organiser's example, "Build a modern website quickly", shows the gap. BriefReady finds one confirmed point in it (a website), two unclear words, and no pages, features, content owner, budget, audience or definition of done. No interviews or surveys were carried out.
 
 **Users.** Freelancers, student teams and small agencies who receive informal requests and must agree the scope before starting.
 
@@ -36,16 +36,15 @@
 
 **External services and tools.** GitHub Pages for hosting. No APIs, AI models, datasets, libraries or templates in the product.
 
-**AI disclosure.** Claude Code, an AI coding assistant, wrote most of the code, tests and documentation, directed by the team.
+**AI disclosure.** Claude Code, an AI coding assistant, wrote most of the code, tests and documentation, directed by the sole participant.
 
-**User testing.** No user testing has been recorded yet. `[TEAM: add real feedback here, or leave this statement as it is]`
+**User testing.** No user testing has been recorded yet.
 
 **Contributions**
 
 | Member | Role | Contribution |
 |---|---|---|
-| `[TEAM: name]` | `[role]` | `[what they did]` |
-| `[TEAM: name]` | `[role]` | `[what they did]` |
+| [@aryanmaurya397](https://github.com/aryanmaurya397) | Sole participant | Chose the scope and publishing approach, approved the plan, and directed the AI assistant that wrote most of the code, tests and documentation |
 
 ## Round 3: The finish
 

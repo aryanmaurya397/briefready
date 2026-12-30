@@ -19,7 +19,7 @@ Open `index.html` in a browser. There is nothing to install or build. Run the te
 Every confirmed or unclear point stores its exact position in the request, so its quote is always the client's own words. Negated wording ("no login") and hedged wording ("maybe a blog") are never listed as confirmed features.
 
 ## Disclosures
-- **AI assistance:** Claude Code, an AI coding assistant, wrote most of the code, tests and documentation, directed by the team.
+- **AI assistance:** Claude Code, an AI coding assistant, wrote most of the code, tests and documentation, directed by the sole participant.
 - **The product itself uses no AI model**, API, dataset, analytics or tracking.
 - **Libraries and templates:** none. Tests use Node's built-in test runner.
 - **Hosting:** GitHub Pages.
