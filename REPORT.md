@@ -18,6 +18,7 @@
 **Technology.** HTML, CSS and JavaScript, with no integrations or outside data. Fixed rules were chosen over an AI model because they are repeatable, private and traceable to exact words. The cost is less flexibility with unusual phrasing.
 
 **Three named improvements**
+
 1. Click a quote to find it in the original request.
 2. Add a client's answer to settle an open point. Undecided replies such as "not sure" are refused.
 3. Download the brief as a Markdown file.
@@ -29,6 +30,7 @@
 **Core workflow.** Working from start to finish on the live site.
 
 **Main technical decisions**
+
 - The analyzer is separate from the page, so it can be tested alone.
 - Points store text positions, not copied text, so quotes cannot drift from the original.
 - Nearby words are checked for negation, doubt, questions and mentions of existing sites.
@@ -61,6 +63,7 @@
 **Known limits.** English only; unusual phrasing can be missed or misread; one request at a time; no shared editing.
 
 **Roadmap**
+
 1. Test with real freelancers and add the phrases the rules miss.
 2. Support Hindi and mixed Hindi-English requests.
 3. Compare a revised request with the earlier version.
